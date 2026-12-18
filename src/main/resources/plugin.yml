@@ -1,0 +1,6 @@
+name: NoTemplateNetherite
+version: 1.0.0
+main: dev.notemplate.netherite.NoTemplateNetherite
+description: Upgrade diamond gear to netherite with just an ingot - no upgrade template needed.
+api-version: '26.2'
+load: POSTWORLD
